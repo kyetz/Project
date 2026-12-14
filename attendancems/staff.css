@@ -19,6 +19,7 @@ a {
 }
 
 body > p a {
+    width: 100%;
     color: #fff;
 }
 
@@ -60,9 +61,8 @@ button {
 button:hover {
     background: #210635;
 }
-/* back button */
+
 .back-button {
-  display: inline-block;
   margin-bottom: 16px;
   padding: 10px 16px;
   border-radius: 8px;

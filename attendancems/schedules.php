@@ -78,7 +78,7 @@ $days = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 <head>
     <meta charset="UTF-8">
     <title>Manage Schedules - Attendance Monitoring System</title>
-    <link rel="stylesheet" href="schedules.css">
+    <link rel="stylesheet" href="schedules.css?v=2">
 </head>
 <body>
 

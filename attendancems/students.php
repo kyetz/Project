@@ -62,7 +62,7 @@ $studentsList = $pdo->query("
 <head>
     <meta charset="UTF-8">
     <title>Manage Students - Attendance Monitoring System</title>
-    <link rel="stylesheet" href="students.css">
+    <link rel="stylesheet" href="students.css?v=2">
 </head>
 <body>
 
